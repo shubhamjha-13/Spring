@@ -1,0 +1,16 @@
+web framework is nothing but collection of tools and modules that is needed 
+to do standard tasks across every web applications.
+
+Spring(Java)
+
+Key principles:
+Simplicity
+Modularity
+Testability
+
+Components:
+Core Spring
+Spring Boot
+Spring Data
+Spring Security
+Spring Cloud

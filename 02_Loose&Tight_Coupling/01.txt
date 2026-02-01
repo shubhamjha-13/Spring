@@ -1,0 +1,15 @@
+Tight Coupling
+It describes a scenario where software components are highly dependent on each other.
+
+Light Coupling
+It describes a scenario where software components are less dependent on each other.
+
+Importance:
+-> Flexibility and Maintainability
+-> Scalability
+-> Testing
+
+How to achieve?
+-> interface and abstraction
+-> Dependency Injection
+-> Event driven architecture
