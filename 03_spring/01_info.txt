@@ -1,0 +1,153 @@
+What is Inversion of Control (IoC)?
+
+Inversion of Control means:
+
+You do NOT create or manage objects yourself.
+The framework (Spring) does it for you.
+
+Normally (without IoC):
+
+Your code controls object creation
+Your code controls dependencies
+
+With IoC:
+
+Spring Framework controls object creation
+Spring injects required dependencies automatically
+
+So the control is inverted — from developer → framework.
+
+
+----------------------
+Simple Real-Life Analogy
+
+👨‍🍳 Without IoC:
+You go to the kitchen, get ingredients, cook food.
+
+🍽️ With IoC (Spring):
+You order food → restaurant prepares → serves you.
+
+You don’t care how it’s cooked, you just use it.
+
+
+-----------------------------
+How Spring Implements IoC
+
+Spring implements IoC using Dependency Injection (DI).
+
+Dependency Injection means:
+
+Dependencies are provided (injected) instead of being created.
+
+
+----------------------
+Dependency Injection is a design pattern commonly used in OOP , where the dependencies of a class are provided
+externally rather than being created within the class itself.
+
+-------------------------------
+Beans
+An object that is created, configured, and managed by the Spring IoC container.
+
+In simple words:
+
+Normal Java object ❌ (created using new)
+Spring Bean ✅ (created by Spring)
+
+
+----------------------
+Beans are managed by the Spring IoC Container provided by the Spring Framework.
+
+A Spring Container is:
+
+The core component of Spring that creates, manages, and controls the lifecycle of Spring Beans.
+In short:
+
+You define what objects you need
+The container decides how & when to create them
+The container is provided by the Spring Framework.
+
+-------------------------
+The container does all of this for you:
+
+✅ Creates beans
+✅ Injects dependencies (DI)
+✅ Manages bean lifecycle
+✅ Handles bean scopes
+✅ Wires objects together
+
+👉 This is how Inversion of Control (IoC) is achieved.
+
+----------------------------
+Types of Spring Containers
+1️⃣ BeanFactory (Basic Container)
+
+Oldest container
+Uses lazy initialization
+Lightweight
+Less features
+
+📌 Mostly not used in modern applications.
+
+2️⃣ ApplicationContext (Advanced Container ✅)
+
+Most commonly used
+Uses eager initialization
+Supports:
+AOP
+Events
+Internationalization
+Annotations
+
+
+----------------------
+How Spring Container Works
+
+Reads configuration
+XML / Annotations / Java Config
+Creates bean objects
+Injects dependencies
+Manages lifecycle
+Destroys beans when application ends
+
+----------------------
+Beans
+
+Definition:
+A bean Definition includes configuration metadata that the container needs to know to create and manage the bean.
+
+Configuration:
+-> Bean Definitions can be provided in various ways , including XML configuration files , annotations , and Java-based configurations.
+-> Beans are configured using XML files, where each bean is defined within <bean> tags with attributes specifying class, properties, and dependencies.
+-> Beans can be configured using annotations like @Component , @Service , @Repository , etc., which are scanned by Spring and managed as beans.
+
+
+lifecycle of beans:
+1) Instantiation
+2) Population of properties
+3) initialization
+4) Ready for use
+5) Destruction
+
+--------------------------
+Dependency Injection
+
+It is a design pattern used in software development to achieve loose coupling between classes,
+by removing the direct dependency instantiation from the dependent class itself.
+
+-> Constructor Injection
+Dependencies are provided to the dependent class through its constructor.
+Dependencies are passed as arguments to the constructor when the dependent class is instantiated.
+Constructor injection ensures that the dependencies are available when the object is created.
+
+-> Setter Injection 
+Dependencies are provided to the dependent class through its setter.
+
+-----------------------
+Autowiring means:
+
+Spring automatically injects a bean into another bean without explicit configuration.
+In simple words:
+You don’t tell Spring explicitly which object to inject
+Spring figures it out by itself
+
+----------------------------

@@ -1,0 +1,21 @@
+Autowiring means:
+
+Spring automatically injects a bean into another bean without explicit configuration.
+In simple words:
+You don’t tell Spring explicitly which object to inject
+Spring figures it out by itself
+
+---------------------------
+How Autowiring Works
+
+Spring checks:
+Type of dependency
+Name of bean
+Qualifier (if provided)
+
+Then injects the matching bean from the container.
+
+----------------------------
+Autowiring by name
+
+Spring matches bean name.

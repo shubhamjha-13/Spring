@@ -1,0 +1,44 @@
+Annotations are metadata you add directly on Java classes, methods, or fields to tell Spring IoC container what to do.
+Instead of writing long XML files, you do this:
+
+@Component
+public class Car {
+}
+
+-> Spring understands: “Oh, I should create and manage this object."
+-----------------
+
+@Component
+-> It refers to a Java class that is managed by the Spring IoC Container.
+
+Component Scanning
+-> It is a feature which helps to automatically detect and register beans from predefined package paths.
+
+---------------
+
+@Autowired 
+-> It tells Spring:
+    “Inject the required dependency automatically.”
+
+Spring looks inside the IoC container, finds a matching bean, and injects it.
+
+-----------------
+@Qualifier
+-> It is used along with @Autowired to tell Spring exactly which bean to inject when multiple beans of the same type exist.
+
+
+-----------------
+@Value
+-> It is used to inject values into bean fields.
+
+------------------
+
+@Configuration
+-> It is used to define Spring beans using Java instead of XML.
+
+-------------------
+
+@Repository
+@Service
+@Controller
+@RequestMapping
