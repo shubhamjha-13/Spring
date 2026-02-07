@@ -1,0 +1,40 @@
+-> Open-source , Java based framework used to create stand-alone, production-grade spring based application.
+------------------
+Spring
+-> Lots of steps involved in setting up, configuration, writing boilerplate code, deployment of the app.
+
+
+SpringBoot
+-> Offer a set of pre-configured components or defaults, and eliminating the need for a lot of boilerplate code that was involved in setting up a Spring  application.
+-> Spring framework + Prebuilt configuration + Embedded Servers
+
+---------------------
+
+Component of SpringBoot
+-> Spring boot starters
+-> Auto Configuration
+-> Spring boot actuator
+-> Embedded Servers
+-> Spring Boot DevTools
+
+
+------------------------
+Advantages
+-> Stand alone and Quick start
+-> Starter code
+-> Less Configuration
+-> Reduced cost and application development time
+
+--------------------------
+Architecture
+
+-> Presentation Layer
+    It presents the data and the application features to the user.
+    This is the layer where in all the controller classes exist.
+
+-> Service layer
+    It is where business logic resides in the aapplication.
+    Tasks such as evaluations, decision making, processing of data is done at this layer.
+
+-> Data access layer
+    It is the layer where all the Repository classes reside.
